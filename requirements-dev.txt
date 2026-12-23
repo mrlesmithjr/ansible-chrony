@@ -45,10 +45,12 @@ cryptography==46.0.5
 dill==0.4.1
     # via pylint
 distro==1.9.0
-    # via ansible-lint
+    # via
+    #   -c requirements.txt
+    #   ansible-lint
 filelock==3.25.2
     # via ansible-lint
-flake8==7.3.0
+flake8==7.5.0
     # via -r requirements-dev.in
 isort==8.0.1
     # via pylint
@@ -92,13 +94,13 @@ platformdirs==4.9.4
     # via
     #   black
     #   pylint
-pycodestyle==2.14.0
+pycodestyle==2.15.0
     # via flake8
 pycparser==3.0
     # via
     #   -c requirements.txt
     #   cffi
-pyflakes==3.4.0
+pyflakes==4.1.0
     # via flake8
 pylint==4.0.5
     # via -r requirements-dev.in
